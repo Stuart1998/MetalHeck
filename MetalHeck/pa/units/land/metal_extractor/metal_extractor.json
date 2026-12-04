@@ -14,7 +14,7 @@
   "consumption": {
     "energy": 0
   }, 
-  "description": "!LOC:Basic manufacturing- Produces metal, can only be placed on metal deposits.", 
+  "description": "!LOC:Basic Economy - Produces metal, can only be placed on metal deposits.", 
   "display_name": "!LOC:Metal Extractor", 
   "events": {
     "build_complete": {
@@ -78,13 +78,13 @@
         {
           "channel": "sight", 
           "layer": "surface_and_air", 
-          "radius": 100, 
+          "radius": 75, 
           "shape": "capsule"
         }, 
         {
           "channel": "sight", 
           "layer": "underwater", 
-          "radius": 100, 
+          "radius": 75, 
           "shape": "capsule"
         }
       ]
@@ -94,12 +94,15 @@
     "diameter": 24.0
   }, 
   "spawn_layers": "WL_AnyHorizontalGroundOrWaterSurface", 
+  "unit_name": "!Metal Extractor", 
   "unit_types": [
+    "UNITTYPE_Custom58", 
     "UNITTYPE_Structure", 
     "UNITTYPE_Basic", 
     "UNITTYPE_MetalProduction", 
     "UNITTYPE_CmdBuild", 
     "UNITTYPE_FabBuild", 
-    "UNITTYPE_Economy"
+    "UNITTYPE_Economy", 
+    "UNITTYPE_FabOrbBuild"
   ]
 }

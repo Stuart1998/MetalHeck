@@ -13,7 +13,7 @@
   "consumption": {
     "energy": 0
   }, 
-  "description": "!LOC:Advanced manufacturing- Produces metal, can only be placed on metal deposits.", 
+  "description": "!LOC:Advanced Economy - Produces metal, can only be placed on metal deposits.", 
   "display_name": "!LOC:Advanced Metal Extractor", 
   "events": {
     "build_complete": {
@@ -24,6 +24,7 @@
       "effect_scale": 0.8
     }
   }, 
+  "icon_vertical_offset": 5, 
   "lamps": [
     {
       "color": [
@@ -40,7 +41,7 @@
       "radius": 5.0
     }
   ], 
-  "max_health": 5000, 
+  "max_health": 3000, 
   "mesh_bounds": [
     15.5, 
     13.3685, 
@@ -79,13 +80,13 @@
         {
           "channel": "sight", 
           "layer": "surface_and_air", 
-          "radius": 100, 
+          "radius": 75, 
           "shape": "capsule"
         }, 
         {
           "channel": "sight", 
           "layer": "underwater", 
-          "radius": 100, 
+          "radius": 75, 
           "shape": "capsule"
         }
       ]
@@ -96,7 +97,9 @@
   }, 
   "spawn_layers": "WL_AnyHorizontalGroundOrWaterSurface", 
   "strategic_icon_priority": 5, 
+  "unit_name": "Advanced Metal Extractor", 
   "unit_types": [
+    "UNITTYPE_Custom58", 
     "UNITTYPE_Structure", 
     "UNITTYPE_Advanced", 
     "UNITTYPE_MetalProduction", 
