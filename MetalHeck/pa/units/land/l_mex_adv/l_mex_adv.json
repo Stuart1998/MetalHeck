@@ -1,9 +1,9 @@
 {
-  "display_name": "Advanced Mass Extractor",
-  "description": "Extracts Metal - can only be placed on metal deposits.",
+  "display_name": "!LOC:Advanced Mass Extractor",
+  "description": "!LOC:Advanced Economy - Produces metal. Can only be placed on metal deposits. Can share a metal deposit with a Mass Extractor.",
   "TEMP_texelinfo": 24.4307,
   "area_build_type": "Sphere",
-  "atrophy_cool_down": 15.0,
+  "atrophy_cool_down": 15,
   "atrophy_rate": 33.3333,
   "audio": {
     "selection_response": {
@@ -20,9 +20,11 @@
       "audio_cue": "/SE/Build_Complete/metal"
     },
     "died": {
+      "audio_cue": "/SE/Death/Factory",
       "effect_scale": 0.8
     }
   },
+  "icon_vertical_offset": 5,
   "lamps": [
     {
       "color": [
@@ -39,7 +41,7 @@
       "radius": 5.0
     }
   ],
-  "max_health": 5000,
+  "max_health": 3000,
   "mesh_bounds": [
     15.5,
     13.3685,
@@ -55,7 +57,7 @@
     "layer": "WL_LandHorizontal"
   },
   "placement_size": [
-    20,
+    16,
     16
   ],
   "production": {

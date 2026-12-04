@@ -5,16 +5,11 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "test_type": "DesireMetal"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "boolean": true,
@@ -26,16 +21,11 @@
         ],
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "test_type": "DesireMetal"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "boolean": true,
@@ -71,11 +61,6 @@
     {
       "build_conditions": [
         [
-          {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
           {
             "test_type": "DesireEnergy"
           },
@@ -121,11 +106,6 @@
     {
       "build_conditions": [
         [
-          {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
           {
             "test_type": "DesireEnergy"
           },

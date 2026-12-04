@@ -1,6 +1,6 @@
 {
-  "display_name": "Mass Extractor",
-  "description": "Extracts Metal - can only be placed on metal deposits.",
+  "display_name": "!LOC:Mass Extractor",
+  "description": "!LOC:Basic Economy - Produces metal. Can only be placed on metal deposits. Can share a metal deposit with an Advanced Mass Extractor.",
   "TEMP_texelinfo": 24.0973,
   "area_build_type": "Sphere",
   "atrophy_cool_down": 15,
@@ -11,7 +11,7 @@
     }
   },
   "base_spec": "/pa/units/land/base_structure/base_structure.json",
-  "build_metal_cost": 240,
+  "build_metal_cost": 170,
   "consumption": {
     "energy": 0
   },
@@ -20,6 +20,7 @@
       "audio_cue": "/SE/Build_Complete/metal"
     },
     "died": {
+      "audio_cue": "/SE/Death/Factory",
       "effect_scale": 0.75
     }
   },
@@ -48,11 +49,11 @@
     "filename": "/pa/units/land/l_mex/l_metal_extractor.papa"
   },
   "placement_size": [
-    20,
+    16,
     16
   ],
   "production": {
-    "metal": 8
+    "metal": 7
   },
   "recon": {
     "observer": {
@@ -82,6 +83,7 @@
     "UNITTYPE_MetalProduction",
     "UNITTYPE_CmdBuild",
     "UNITTYPE_FabBuild",
+    "UNITTYPE_FabOrbBuild",
     "UNITTYPE_Economy",
     "UNITTYPE_Custom1"
   ]

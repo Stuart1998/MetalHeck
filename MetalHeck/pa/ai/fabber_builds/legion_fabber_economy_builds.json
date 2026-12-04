@@ -5,16 +5,15 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
+            "boolean": false,
+            "test_type": "PlanetIsGasGiant"
           },
           {
             "test_type": "DesireMetal"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -25,7 +24,8 @@
         ]
       ],
       "builders": [
-        "AnyLegionFabberBasic"
+        "AnyLegionFabberBasic",
+        "LegionOrbitalBasicFabber"
       ],
       "instance_count": 2,
       "name": "Legion - Basic Metal Extractor - Desire - Area",
@@ -48,22 +48,21 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
             "boolean": false,
+            "test_type": "PlanetIsGasGiant"
+          },
+          {
+            "boolean": false,
             "test_type": "AloneOnPlanet"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -80,22 +79,21 @@
         ],
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
             "boolean": false,
+            "test_type": "PlanetIsGasGiant"
+          },
+          {
+            "boolean": false,
             "test_type": "AloneOnPlanet"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -112,7 +110,8 @@
         ]
       ],
       "builders": [
-        "AnyLegionFabberBasic"
+        "AnyLegionFabberBasic",
+        "LegionOrbitalBasicFabber"
       ],
       "instance_count": 2,
       "name": "Legion - Basic Metal Extractor - Expand - Area 1",
@@ -135,14 +134,13 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
+            "boolean": false,
+            "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
             "boolean": false,
-            "string0": "SlowerExpansion",
-            "test_type": "HasPersonalityTag"
+            "test_type": "PlanetIsGasGiant"
           },
           {
             "test_type": "CanAffordBuildDemand"
@@ -152,8 +150,8 @@
             "test_type": "AloneOnPlanet"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -170,14 +168,13 @@
         ],
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
+            "boolean": false,
+            "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
             "boolean": false,
-            "string0": "SlowerExpansion",
-            "test_type": "HasPersonalityTag"
+            "test_type": "PlanetIsGasGiant"
           },
           {
             "test_type": "CanAffordBuildDemand"
@@ -187,8 +184,8 @@
             "test_type": "AloneOnPlanet"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -205,7 +202,8 @@
         ]
       ],
       "builders": [
-        "AnyLegionFabberBasic"
+        "AnyLegionFabberBasic",
+        "LegionOrbitalBasicFabber"
       ],
       "instance_count": 4,
       "name": "Legion - Basic Metal Extractor - Expand - Area Alone",
@@ -228,21 +226,20 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
+            "boolean": false,
+            "test_type": "PlanetIsGasGiant"
+          },
+          {
             "test_type": "CanAffordBuildDemand"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -253,7 +250,8 @@
         ]
       ],
       "builders": [
-        "AnyLegionFabberBasic"
+        "AnyLegionFabberBasic",
+        "LegionOrbitalBasicFabber"
       ],
       "instance_count": 4,
       "name": "Legion - Basic Metal Extractor - Expand Low Pri - Area",
@@ -276,21 +274,21 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
+            "boolean": false,
+            "test_type": "PlanetIsGasGiant"
           },
           {
             "test_type": "DesireMetal"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
       "builders": [
-        "AnyLegionFabberBasic"
+        "AnyLegionFabberBasic",
+        "LegionOrbitalBasicFabber"
       ],
       "instance_count": 2,
       "name": "Legion - Basic Metal Extractor - Desire",
@@ -312,18 +310,17 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "boolean": false,
+            "test_type": "PlanetIsGasGiant"
+          },
+          {
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -340,18 +337,17 @@
         ],
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "boolean": false,
+            "test_type": "PlanetIsGasGiant"
+          },
+          {
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           },
           {
             "compare0": ">",
@@ -368,7 +364,8 @@
         ]
       ],
       "builders": [
-        "AnyLegionFabberBasic"
+        "AnyLegionFabberBasic",
+        "LegionOrbitalBasicFabber"
       ],
       "instance_count": 2,
       "name": "Legion - Basic Metal Extractor - Expand 1",
@@ -390,26 +387,26 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
           },
           {
+            "boolean": false,
+            "test_type": "PlanetIsGasGiant"
+          },
+          {
             "test_type": "CanAffordBuildDemand"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoBasicMetalExtractor"
+            "string0": "LegionEcoBasicMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
       "builders": [
-        "AnyLegionFabberBasic"
+        "AnyLegionFabberBasic",
+        "LegionOrbitalBasicFabber"
       ],
       "instance_count": 4,
       "name": "Legion - Basic Metal Extractor - Expand Low Pri",
@@ -429,11 +426,6 @@
     {
       "build_conditions": [
         [
-          {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
           {
             "test_type": "DesireEnergy"
           },
@@ -461,11 +453,6 @@
           }
         ],
         [
-          {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
           {
             "test_type": "DesireEnergy"
           },
@@ -513,11 +500,6 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "test_type": "DesireMetal"
           },
           {
@@ -527,8 +509,8 @@
             "value0": 0
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoAdvancedMetalExtractor"
+            "string0": "LegionEcoAdvancedMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
@@ -559,11 +541,6 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
@@ -582,8 +559,8 @@
             "value0": 0
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoAdvancedMetalExtractor"
+            "string0": "LegionEcoAdvancedMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
@@ -612,11 +589,6 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
@@ -635,8 +607,8 @@
             "value0": 0
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoAdvancedMetalExtractor"
+            "string0": "LegionEcoAdvancedMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
@@ -665,16 +637,11 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "test_type": "DesireMetal"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoAdvancedMetalExtractor"
+            "string0": "LegionEcoAdvancedMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
@@ -704,11 +671,6 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
@@ -717,8 +679,8 @@
             "test_type": "CanAffordBuildDemand"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoAdvancedMetalExtractor"
+            "string0": "LegionEcoAdvancedMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
@@ -746,11 +708,6 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "boolean": false,
             "string0": "SlowerExpansion",
             "test_type": "HasPersonalityTag"
@@ -759,8 +716,8 @@
             "test_type": "CanAffordBuildDemand"
           },
           {
-			    	"test_type": "CanFindPlaceToBuild",
-            "string0": "LegionEcoAdvancedMetalExtractor"
+            "string0": "LegionEcoAdvancedMetalExtractor",
+            "test_type": "CanFindPlaceToBuild"
           }
         ]
       ],
@@ -786,11 +743,6 @@
     {
       "build_conditions": [
         [
-          {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
           {
             "test_type": "DesireEnergy"
           },
@@ -827,11 +779,6 @@
       "build_conditions": [
         [
           {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
-          {
             "compare0": "<",
             "test_type": "EnergyStorageToProductionRatio",
             "value0": 5
@@ -845,11 +792,6 @@
           }
         ],
         [
-          {
-            "boolean": true,
-            "string0": "Vanilla",
-            "test_type": "HasPersonalityTag"
-          },
           {
             "compare0": "<",
             "test_type": "MetalStorageToProductionRatio",
