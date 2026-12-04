@@ -14,9 +14,6 @@
         "server-mod",
 		"game-mode"
     ],
-    "dependencies": [
-	    "com.pa.quitch.qAIModCompatibilityPatch"
-    ],
     "icon": "https://raw.githubusercontent.com/pamods/pamods.github.io/master/icons/metalbackground.jpg",
     "priority": 90
 }

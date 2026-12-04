@@ -6,17 +6,13 @@
 		"shared_instance_count": "BasicMetal",
 		"priority": 501,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "DesireMetal"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -41,13 +37,9 @@
 		"shared_instance_count": "BasicMetal",
 		"priority": 499,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -56,7 +48,7 @@
 				"boolean": false
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -70,10 +62,6 @@
 			}],
 			[{
 				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
-				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
 			}, {
@@ -81,7 +69,7 @@
 				"boolean": false
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -111,13 +99,9 @@
 		"shared_instance_count": "BasicMetal",
 		"priority": 499,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -128,7 +112,7 @@
 				"boolean": true
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -142,10 +126,6 @@
 			}],
 			[{
 				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
-				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
 			}, {
@@ -155,7 +135,7 @@
 				"boolean": true
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -185,13 +165,9 @@
 		"shared_instance_count": "BasicMetal",
 		"priority": 2,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -199,7 +175,7 @@
 				"test_type": "CanAffordBuildDemand"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -224,17 +200,13 @@
 		"shared_instance_count": "BasicMetal",
 		"priority": 501,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "DesireMetal"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -253,19 +225,15 @@
 		"shared_instance_count": "BasicMetal",
 		"priority": 499,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -279,15 +247,11 @@
 			}],
 			[{
 				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
-				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}, {
 				"test_type": "UnitCountOnPlanet",
 				"unit_type_string0": "Structure & Factory & Construction - Orbital",
@@ -316,13 +280,9 @@
 		"shared_instance_count": "BasicMetal",
 		"priority": 2,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -330,7 +290,7 @@
 				"test_type": "CanAffordBuildDemand"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-"string0": "BasicMetalExtractor"
+				"string0": "BasicMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -350,13 +310,9 @@
 		"shared_instance_count": "BasicEnergy",
 		"cross_planet_shared_count": true,
 		"priority": 500,
-		"builders": ["AnyUberBasicFabber"],
+		"builders": ["AnyBasicFabber"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "DesireEnergy"
 			}, {
 				"test_type": "UnitCountOnPlanet",
@@ -378,10 +334,6 @@
 				"string0": "BasicEnergyGenerator"
 			}],
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "DesireEnergy"
 			}, {
 				"test_type": "UnitCountOnPlanet",
@@ -417,13 +369,9 @@
 		"shared_instance_count": "AdvancedMetal",
 		"priority": 610,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "DesireMetal"
 			}, {
 				"test_type": "UnitCountOnPlanet",
@@ -432,7 +380,7 @@
 				"value0": 0
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-        "string0": "AdvancedMetalExtractor"
+				"string0": "AdvancedMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -452,13 +400,9 @@
 		"shared_instance_count": "AdvancedMetal",
 		"priority": 609,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -474,7 +418,7 @@
 				"value0": 0
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-        "string0": "AdvancedMetalExtractor"
+				"string0": "AdvancedMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -494,13 +438,9 @@
 		"shared_instance_count": "AdvancedMetal",
 		"priority": 609,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -516,7 +456,7 @@
 				"value0": 0
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-        "string0": "AdvancedMetalExtractor"
+				"string0": "AdvancedMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -538,17 +478,13 @@
 		"shared_instance_count": "AdvancedMetal",
 		"priority": 614,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "DesireMetal"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-        "string0": "AdvancedMetalExtractor"
+				"string0": "AdvancedMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -567,13 +503,9 @@
 		"shared_instance_count": "AdvancedMetal",
 		"priority": 609,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -581,7 +513,7 @@
 				"test_type": "CanAffordBuildDemand"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-        "string0": "AdvancedMetalExtractor"
+				"string0": "AdvancedMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -600,13 +532,9 @@
 		"shared_instance_count": "AdvancedMetal",
 		"priority": 2,
 		"base_sort": "FromBuilder",
-		"builders": ["AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "HasPersonalityTag",
 				"string0": "SlowerExpansion",
 				"boolean": false
@@ -614,7 +542,7 @@
 				"test_type": "CanAffordBuildDemand"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
-        "string0": "AdvancedMetalExtractor"
+				"string0": "AdvancedMetalExtractor"
 			}]
 		],
 		"placement_rules": {
@@ -635,13 +563,9 @@
 		"shared_instance_count": "AdvancedEnergy",
 		"cross_planet_shared_count": true,
 		"priority": 615,
-		"builders": ["AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "DesireEnergy"
 			}, {
 				"test_type": "CanFindPlaceToBuild",
@@ -663,13 +587,9 @@
 		"to_build": "EnergyStorage",
 		"instance_count": 1,
 		"priority": 140,
-		"builders": ["AnyUberBasicFabber", "AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyBasicFabber", "AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "EnergyStorageToProductionRatio",
 				"compare0": "<",
 				"value0": 5
@@ -695,13 +615,9 @@
 		"to_build": "MetalStorage",
 		"instance_count": 1,
 		"priority": 140,
-		"builders": ["AnyUberBasicFabber", "AnyUberAdvancedFabber", "UberSupportCommander"],
+		"builders": ["AnyBasicFabber", "AnyAdvancedFabber", "SupportCommander"],
 		"build_conditions": [
 			[{
-				"test_type": "HasPersonalityTag",
-				"string0": "Vanilla",
-				"boolean": true
-			}, {
 				"test_type": "MetalStorageToProductionRatio",
 				"compare0": "<",
 				"value0": 6
